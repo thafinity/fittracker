@@ -4,7 +4,7 @@ import {
   getFoodLogs, createFoodLog, deleteFoodLog,
   getExerciseLogs, createExerciseLog, deleteExerciseLog,
   getWeeklyRecap
-} from './api';
+} from './frontend/api';
 
 const MEAL_ICONS     = { breakfast: '🌅', lunch: '☀️', dinner: '🌙', snack: '🍪' };
 const EXERCISE_ICONS = { cardio: '🏃', strength: '💪', flexibility: '🧘', sports: '⚽', other: '🏋️' };

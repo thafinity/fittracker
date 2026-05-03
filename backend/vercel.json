@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "api/*.js", "use": "@vercel/node" }
+  ],
+  "routes": [
+    { "src": "/api/foodlogs/(.*)", "dest": "/api/foodlogs.js" },
+    { "src": "/api/foodlogs", "dest": "/api/foodlogs.js" },
+    { "src": "/api/exercises/(.*)", "dest": "/api/exercises.js" },
+    { "src": "/api/exercises", "dest": "/api/exercises.js" },
+    { "src": "/api/weekly", "dest": "/api/weekly.js" }
+  ]
+}
